@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.png" alt="Wardley Maps logo" width="400"></p>
+
 # Wardley Maps
 
 An interactive Wardley map editor and tutorial built with plain HTML5, ES modules and d3.js.
